@@ -221,7 +221,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [Snaproid Glitch Effects](https://snaproid.com/effects/glitch) — Free glitch effect presets for photos and videos.
 - [Supermosh](https://supermosh.github.io/) — Datamosh videos directly in the browser.
 - [Veed.io Glitch Video Effect](https://www.veed.io/tools/glitch-video) — Free online glitch video editor.
-- [VHS Filter](https://vhsfilter.com/) — Adds retro tape effects to photos and short videos with adjustable browser-based controls and presets.
+- [VHS Filter](https://vhsfilter.com/) — Browser-based VHS/retro tape effect for photos and short videos. Free tier exports 720p with watermark; $6.99 one-time for watermark-free 1080p.
 - [Videvo Glitch Overlays](https://www.videvo.net/stock-video-footage/glitch/) — Free glitch overlay stock videos.
 
 ### Particle Systems
