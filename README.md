@@ -69,6 +69,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [iArt.ai Kinetic Typography Maker](https://www.iart.ai/kinetic-typography) — AI-powered kinetic typography generator from text prompts.
 - [LottieFiles](https://lottiefiles.com/) — Free Lottie animation library with text animations embeddable anywhere.
 - [Media.io Kinetic Typography Maker](https://www.media.io/create/kinetic-typography-maker.html) — Free online AI kinetic typography maker with HD export.
+- [NENE Vector Animation Maker](https://nene.video/vector-animation) — Free browser quick edit for pixel-sharp 60fps SVG vector & kinetic typography motion graphics (MP4 / alpha WebM).
 - [Mixkit Kinetic Templates](https://mixkit.co/free-after-effects-templates/kinetic/) — Free After Effects kinetic typography templates, no signup.
 - [Motion Array Kinetic Typography](https://motionarray.com/after-effects-templates/free) — Free After Effects kinetic typography and title templates.
 - [Renderforest Animated Text Generator](https://www.renderforest.com/animated-text-generator) — Free online animated text generator with 600+ kinetic typography scenes.
