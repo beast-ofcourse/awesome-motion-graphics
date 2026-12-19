@@ -478,6 +478,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [Motionity](https://motionity.app/) — Free open-source After Effects alternative in the browser.
 - [Pikimov](https://pikimov.com/) — Free online motion design tool, no signup needed.
 - [Rive](https://rive.app/) — Free real-time interactive animation tool.
+- [SpokesX Caption & Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) — Free browser tool to audit 9:16 subtitle safe-zone collisions, CPL/CPS caption pacing, and export WebVTT or SRT files with no signup.
 - [Typito](https://typito.com/) — Free online video editor for text and motion graphics.
 - [Veed.io](https://www.veed.io/) — Free online video editor with motion graphics tools.
 - [Vivipilot](https://vivipilot.com/) — Free online animation and motion graphics tool.
