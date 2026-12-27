@@ -475,6 +475,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [FlashFX](https://flashfx.app/) — Free online video effect generator.
 - [imgmov Last Frame Extractor](https://imgmov.com/extract-last-frame-from-video) — Free browser tool to inspect a local video’s ending and export a selected frame as PNG, with no signup.
 - [Jitter](https://jitter.video/) — Free online motion graphics tool with no download required.
+- [Motion Port](https://lz020316.github.io/motion-port/) — Free browser tool to preview a Rive state machine and export it as a GDevelop 2D object.
 - [Motionity](https://motionity.app/) — Free open-source After Effects alternative in the browser.
 - [Pikimov](https://pikimov.com/) — Free online motion design tool, no signup needed.
 - [Rive](https://rive.app/) — Free real-time interactive animation tool.
