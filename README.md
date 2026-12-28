@@ -567,6 +567,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [Archive 3D](https://archive3d.net/) — Free 3D model library with thousands of assets.
 - [CGTrader Free Section](https://www.cgtrader.com/free-3d-models) — Free 3D models for personal and commercial use.
 - [Free3D](https://free3d.com/) — Free 3D model marketplace with various categories.
+- [Horrd Cookware](https://horrd.com/packs/cc0-cookware/) — 20 CC0 kitchen props in Blender and GLB formats for product shots.
 - [Poly Haven 3D Assets](https://polyhaven.com/) — CC0 3D models, HDRIs, and textures.
 - [Polycam Free 3D Scans](https://poly.cam/) — Free 3D scanned models from real objects.
 - [Quaternius](https://quaternius.com/) — Free low-poly 3D models for games.
