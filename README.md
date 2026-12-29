@@ -488,6 +488,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 ### AI Tools
 
 - [Creen AI](https://creen.ai/) — Free AI video generator with 26 models, no login needed.
+- [DESIGN:OS SVG Animation](https://github.com/jangtrinh/design-os-svg-animation) — Free tool for AI coding agents to turn line drawings into animated SVG and export 1080p video.
 - [Free.ai Tools](https://free.ai/) — Collection of free AI tools for video and images.
 - [LoreMotion](https://loremotion.com/) — Free AI motion graphics generator, no watermark.
 - [MakeCaption](https://makecaption.com/) — Free AI caption generator, runs fully locally.
