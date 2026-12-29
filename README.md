@@ -532,7 +532,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [Motion Cafe](https://motioncafe.co/) — French motion design inspiration and community platform.
 - [Motion Design Awards](https://www.motiondesignawards.com/) — Daily award platform for motion design projects.
 - [Motion Index](https://www.motionindex.io/) — Handpicked product film reference library.
-- [MotionClue](https://www.motionclue.com/) — Free gallery of coded motion design with the prompt, model and tools behind each piece.
+- [MotionClue](https://www.motionclue.com/) — Free gallery of coded motion design with a prompt to copy, the model and the tools for each piece.
 - [Motionimo](https://www.motionimo.xyz/) — Motion designers' HQ with daily inspiration.
 - [Motionref.xyz](https://motionref.xyz/) — Curated 3D motion inspiration library by category.
 - [Motionographer](https://motionographer.com/) — Industry news, work, and interviews for motion designers.
