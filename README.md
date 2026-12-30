@@ -613,4 +613,4 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 
 ## License
 
-MIT © [Bhavin](https://github.com/Bhavin)
+MIT © [Bhavin](https://github.com/beast-ofcourse)
