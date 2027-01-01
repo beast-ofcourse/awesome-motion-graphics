@@ -455,6 +455,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [Mixkit DaVinci Resolve Templates](https://mixkit.co/free-davinci-resolve-templates/) — Free DaVinci Resolve templates for titles and effects.
 - [Mononodes Free Fusion Nodes](https://mononodes.com/free-fusion-nodes) — Free Fusion compositing nodes for DaVinci Resolve.
 - [Reactor](https://reactor.steakunderwater.com/) — Free package manager for DaVinci Resolve with hundreds of tools.
+- [Tanglement Free Film LUTs](https://tanglement.ai/cine-luts/free-luts/?utm_source=awesome-motion-graphics&utm_medium=list&utm_campaign=free0101) — Six free .cube film looks for Rec.709 footage, no signup.
 - [Video Editor Studio Free Pack](https://videoeditorstudio.com/free-davinci-resolve-pack) — 300+ free DaVinci Resolve assets.
 
 ### Blender
