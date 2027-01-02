@@ -473,6 +473,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 ### Web-Based Tools
 
 - [CapCut](https://www.capcut.com/) — Free online video editor with motion graphics features.
+- [CreaseRay](https://roamloop.github.io/creaseray/) — Free browser studio to turn any photo into a 3D L-corner billboard, loop, or printable A4/Letter fold card, with no signup.
 - [FlashFX](https://flashfx.app/) — Free online video effect generator.
 - [imgmov Last Frame Extractor](https://imgmov.com/extract-last-frame-from-video) — Free browser tool to inspect a local video’s ending and export a selected frame as PNG, with no signup.
 - [Jitter](https://jitter.video/) — Free online motion graphics tool with no download required.
