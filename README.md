@@ -484,6 +484,7 @@ A curated collection of the best **free** motion graphics resources — fonts, e
 - [Typito](https://typito.com/) — Free online video editor for text and motion graphics.
 - [Veed.io](https://www.veed.io/) — Free online video editor with motion graphics tools.
 - [Vivipilot](https://vivipilot.com/) — Free online animation and motion graphics tool.
+- [WOBverse](https://wobverse.com/en/) — Free browser photo animator and editor with no login, on-device processing, motion presets, depth-based camera movement, and GIF/WebM/MP4/APNG export.
 
 ### AI Tools
 
